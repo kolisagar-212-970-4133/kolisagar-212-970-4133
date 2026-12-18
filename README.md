@@ -1,30 +1,26 @@
-![Sagar Koli — Software Engineer](./assets/banner.jpg)
+[![Sagar Koli — Software Engineer](./assets/banner.jpg)](https://kolisagar-212-970-4133.github.io/)
 
-<p align="center"><strong>Pune, India</strong>　 ·　 <a href="https://kolisagar-212-970-4133.github.io/ranklens/">Live search demo ↗</a>　 ·　 <a href="https://github.com/kolisagar-212-970-4133/tracefold">Java profiler</a>　 ·　 <a href="https://www.linkedin.com/in/sagar-koli-87a62a157/">LinkedIn ↗</a></p>
+<p align="center"><a href="https://kolisagar-212-970-4133.github.io/"><strong>Launch Systems Lab ↗</strong></a>　 ·　 <a href="https://kolisagar-212-970-4133.github.io/#stats">Live GitHub stats</a>　 ·　 <a href="https://www.linkedin.com/in/sagar-koli-87a62a157/">LinkedIn</a>　 ·　 Pune, India</p>
 
-## What changed when we shipped the new version?
+I build tools to answer questions that averages hide. Which call slowed checkout? Did retries save requests? What changed when we shipped a new ranking model?
 
-I build developer tools that make it easier to spot a search regression or track down a change in JVM performance.
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkolisagar-212-970-4133&query=%24.public_repos&label=Public%20repos&style=for-the-badge&labelColor=081c2b&color=63e7fa)](https://kolisagar-212-970-4133.github.io/) [![GitHub followers](https://img.shields.io/github/followers/kolisagar-212-970-4133?label=Followers&style=for-the-badge&labelColor=081c2b&color=63e7fa)](https://kolisagar-212-970-4133.github.io/) [![GitHub stars](https://img.shields.io/github/stars/kolisagar-212-970-4133?label=Stars&style=for-the-badge&labelColor=081c2b&color=63e7fa)](https://kolisagar-212-970-4133.github.io/)
 
-<a href="https://kolisagar-212-970-4133.github.io/ranklens/"><img width="49%" src="./assets/ranklens.svg" alt="RankLens demo — the candidate overtakes the baseline at depth two"></a> <a href="https://github.com/kolisagar-212-970-4133/tracefold#reproduce-a-hot-loop-change"><img width="49%" src="./assets/tracefold.svg" alt="TraceFold demo — rotate accounted for all 505 samples before the change. Afterward, multiply accounted for 97.18% of 532 samples."></a>
+[![Systems Lab — Open console](./assets/strip0.svg)](https://kolisagar-212-970-4133.github.io/)
 
-### [RankLens](https://github.com/kolisagar-212-970-4133/ranklens)　/　JavaScript
+<a href="https://kolisagar-212-970-4133.github.io/spanscope/"><img width="49%" src="./assets/spanscope.svg" alt="SpanScope · Explore a 480 ms checkout trace"></a> <a href="https://kolisagar-212-970-4133.github.io/retrylab/"><img width="49%" src="./assets/retrylab.svg" alt="RetryLab · Compare retry policies during an outage"></a>
 
-**Would you ship a search update if your AI assistant reads only the first result?** In this six-query demo, the new ranking improves nDCG from 0.570 to 0.691 at three results. At one result, it drops from 0.500 to 0.333.
+**[SpanScope](https://kolisagar-212-970-4133.github.io/spanscope/)**　A 480 ms checkout hides a 196 ms database call. Filter the demo by `sql` or inspect your own Zipkin trace locally. Overlapping child spans count only once. [Source ↗](https://github.com/kolisagar-212-970-4133/kolisagar-212-970-4133.github.io/tree/main/spanscope)
 
-RankLens lets you inspect the queries behind those numbers in a browser and catch regressions from the command line.
+**[RetryLab](https://kolisagar-212-970-4133.github.io/retrylab/)**　In the default simulation, randomized backoff cuts lost requests from 140 to zero compared with fixed retries. The tradeoff is a jump in p95 delay from 3 to 5 seconds for successful requests. [Source ↗](https://github.com/kolisagar-212-970-4133/kolisagar-212-970-4133.github.io/tree/main/retrylab)
 
-[**Try the live demo ↗**](https://kolisagar-212-970-4133.github.io/ranklens/) · [Explore the sample](https://github.com/kolisagar-212-970-4133/ranklens#try-a-counterexample) · [Scoring logic](https://github.com/kolisagar-212-970-4133/ranklens/blob/main/metrics.mjs) · [Tests](https://github.com/kolisagar-212-970-4133/ranklens/blob/main/test.mjs)
+<a href="https://kolisagar-212-970-4133.github.io/ranklens/"><img width="49%" src="./assets/ranklens.svg" alt="RankLens · Search quality by result depth"></a> <a href="https://github.com/kolisagar-212-970-4133/tracefold"><img width="49%" src="./assets/tracefold.svg" alt="TraceFold · Compare two Java Flight Recorder captures"></a>
 
-### [TraceFold](https://github.com/kolisagar-212-970-4133/tracefold)　/　Java 21
+**[RankLens](https://kolisagar-212-970-4133.github.io/ranklens/)**　A search change improves nDCG at three results but makes the first result worse. Inspect all six queries in the browser or run the [JavaScript check](https://github.com/kolisagar-212-970-4133/ranklens) in CI.
 
-**Where did the JVM spend more of its time?** TraceFold compares two Java Flight Recorder files locally. It shows which methods gained or lost the largest share of execution samples, even when the recordings contain different numbers of samples.
+**[TraceFold](https://github.com/kolisagar-212-970-4133/tracefold)**　Compare Java Flight Recorder samples across two runs. In the [demo workload](https://github.com/kolisagar-212-970-4133/tracefold#reproduce-a-hot-loop-change), the hot loop moves from `rotate` to `multiply`. Export the differences to CSV.
 
-In one run of the included workload, `rotate` accounted for all 505 samples in the first recording. In the second, `multiply` accounted for 517 of 532. Sample counts vary by run.
-
-[Run the comparison](https://github.com/kolisagar-212-970-4133/tracefold#reproduce-a-hot-loop-change) · [Profiler code](https://github.com/kolisagar-212-970-4133/tracefold/blob/main/TraceFold.java) · [Demo workload](https://github.com/kolisagar-212-970-4133/tracefold/blob/main/Workload.java)
-
-### Open source　/　ML.js
+![Open source — ML.js regression tests](./assets/strip1.svg)
 
 Five AI-assisted pull requests with regression tests. Each link leads to the code, test cases and current review status.
 
@@ -36,6 +32,6 @@ Five AI-assisted pull requests with regression tests. Each link leads to the cod
 | [KNN #20](https://github.com/mljs/knn/pull/20) | Count numeric and string class labels separately. |
 | [Confusion Matrix #18](https://github.com/mljs/confusion-matrix/pull/18) | Reject inconsistent row lengths before they corrupt classification metrics. |
 
----
+[![Contact Sagar Koli on LinkedIn](./assets/strip2.svg)](https://www.linkedin.com/in/sagar-koli-87a62a157/)
 
-**Open to developer roles and paid projects** in Java, JavaScript, AI search evaluation and performance tooling. For a bug or feature idea, open an issue in [RankLens](https://github.com/kolisagar-212-970-4133/ranklens/issues) or [TraceFold](https://github.com/kolisagar-212-970-4133/tracefold/issues) with a small, reproducible example.
+**Open to developer roles and paid projects** in Java, JavaScript, search evaluation and performance tooling. [Connect on LinkedIn ↗](https://www.linkedin.com/in/sagar-koli-87a62a157/) · [Report a lab issue](https://github.com/kolisagar-212-970-4133/kolisagar-212-970-4133.github.io/issues)
