@@ -1,10 +1,16 @@
-![Sagar Koli · Search evaluation and Java performance. A six-query RankLens comparison shows the candidate overtaking the baseline at the second result.](./retrieval.svg)
+![Sagar Koli — Software Engineer](./assets/banner.jpg)
 
-I build tools for developers who need to answer one question before shipping a change. **What got better, and what got worse?**
+<p align="center"><strong>Pune, India</strong>　 ·　 <a href="https://kolisagar-212-970-4133.github.io/ranklens/">Live search demo ↗</a>　 ·　 <a href="https://github.com/kolisagar-212-970-4133/tracefold">Java profiler</a>　 ·　 <a href="https://www.linkedin.com/in/sagar-koli-87a62a157/">LinkedIn ↗</a></p>
+
+## What changed when we shipped the new version?
+
+I build developer tools that make it easier to spot a search regression or track down a change in JVM performance.
+
+<a href="https://kolisagar-212-970-4133.github.io/ranklens/"><img width="49%" src="./assets/ranklens.svg" alt="RankLens demo — the candidate overtakes the baseline at depth two"></a> <a href="https://github.com/kolisagar-212-970-4133/tracefold#reproduce-a-hot-loop-change"><img width="49%" src="./assets/tracefold.svg" alt="TraceFold demo — rotate accounted for all 505 samples before the change. Afterward, multiply accounted for 97.18% of 532 samples."></a>
 
 ### [RankLens](https://github.com/kolisagar-212-970-4133/ranklens)　/　JavaScript
 
-**Would you ship a search update if your AI assistant reads only the first result?** In the six-query demo above, the new ranking improves nDCG from 0.570 to 0.691 at three results. At one result, it drops from 0.500 to 0.333.
+**Would you ship a search update if your AI assistant reads only the first result?** In this six-query demo, the new ranking improves nDCG from 0.570 to 0.691 at three results. At one result, it drops from 0.500 to 0.333.
 
 RankLens lets you inspect the queries behind those numbers in a browser and catch regressions from the command line.
 
@@ -14,7 +20,7 @@ RankLens lets you inspect the queries behind those numbers in a browser and catc
 
 **Where did the JVM spend more of its time?** TraceFold compares two Java Flight Recorder files locally. It shows which methods gained or lost the largest share of execution samples, even when the recordings contain different numbers of samples.
 
-Try it with the included workload, which switches between two hot loops. No production recordings needed.
+In one run of the included workload, `rotate` accounted for all 505 samples in the first recording. In the second, `multiply` accounted for 517 of 532. Sample counts vary by run.
 
 [Run the comparison](https://github.com/kolisagar-212-970-4133/tracefold#reproduce-a-hot-loop-change) · [Profiler code](https://github.com/kolisagar-212-970-4133/tracefold/blob/main/TraceFold.java) · [Demo workload](https://github.com/kolisagar-212-970-4133/tracefold/blob/main/Workload.java)
 
