@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="316" viewBox="0 0 1120 316" role="img" aria-labelledby="title desc">
+<title id="title">Sagar Koli | Developer tools</title>
+<desc id="desc">RankLens six-query example. The candidate trails the baseline at K=1 but leads at K=2 through 5.</desc>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#0a111d"/><stop offset="1" stop-color="#102235"/></linearGradient>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#719cba" opacity=".15"/></pattern>
+</defs>
+<rect width="1120" height="316" rx="18" fill="url(#bg)"/>
+<rect width="1120" height="316" rx="18" fill="url(#grid)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#f1f6ff">
+<g font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#77efd0" letter-spacing="2">
+<path d="M47 46l13 -13 13 13 -13 13Z M55 46l5 -5 5 5 -5 5Z" fill="#77efd0" fill-rule="evenodd"/>
+<text x="90" y="52">DEVELOPER TOOLS</text>
+</g>
+<text x="42" y="144" font-size="76" font-weight="bold" letter-spacing="-4">Sagar Koli</text>
+<text x="48" y="195" font-size="26" fill="#c1d5e8">Search evaluation</text>
+<text x="48" y="230" font-size="26" fill="#c1d5e8">Java performance</text>
+<text x="48" y="279" font-size="16" font-family="monospace" letter-spacing="2" fill="#8dadca">PUNE  /  INDIA</text>
+<g transform="translate(568 0)">
+<text x="0" y="51" font-size="19" font-weight="bold">RankLens</text><text x="487" y="51" text-anchor="end" font-size="16" fill="#b7cde1">nDCG · 6 sample queries</text>
+<path stroke="#325066" stroke-dasharray="4 5" d="M54 88H487M54 154H487M54 220H487"/>
+<g font-family="monospace" font-size="16" fill="#afc9df">
+<text x="0" y="93">0.8</text><text x="0" y="159">0.5</text><text x="0" y="225">0.2</text>
+<text x="51" y="247">K=1</text><text x="160" y="247">2</text><text x="265" y="247">3</text><text x="370" y="247">4</text><text x="475" y="247">5</text>
+</g>
+<g fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path stroke="#ffb28d" stroke-dasharray="7 7" d="M60 154L165 168.18 270 138.61 375 128.93 480 128.93 M54 281h31"/>
+<path stroke="#77efd0" d="M60 190.67L165 130.21 270 111.88 375 102.20 480 102.20 M245 281h31"/>
+</g>
+<g fill="#77efd0"><circle cx="60" cy="190.67" r="5"/><circle cx="165" cy="130.21" r="5"/><circle cx="270" cy="111.88" r="5"/><circle cx="375" cy="102.20" r="5"/><circle cx="480" cy="102.20" r="5"/></g>
+<g font-size="17"><text x="98" y="287">Baseline</text><text x="289" y="287">Candidate</text></g>
+</g></g></svg>
