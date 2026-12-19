@@ -8,6 +8,12 @@ I build tools to answer questions that averages hide. Which call slowed checkout
 
 [![Systems Lab — Open console](./assets/strip0.svg)](https://kolisagar-212-970-4133.github.io/)
 
+<a href="https://kolisagar-212-970-4133.github.io/cachescope/"><img width="49%" src="./assets/cachescope.svg" alt="CacheScope demo"></a> <a href="https://kolisagar-212-970-4133.github.io/budgetwatch/"><img width="49%" src="./assets/budgetwatch.svg" alt="BudgetWatch demo"></a>
+
+**[CacheScope](https://kolisagar-212-970-4133.github.io/cachescope/)**　Replay the same request sequence with FIFO and LRU. Switch to the FIFO wins example to see why promoting a cache hit can backfire.
+
+**[BudgetWatch](https://kolisagar-212-970-4133.github.io/budgetwatch/)**　Import request and error counts to check an availability target. The [CLI](https://github.com/kolisagar-212-970-4133/kolisagar-212-970-4133.github.io/tree/main/budgetwatch) exits with code 1 when the error budget is exceeded.
+
 <a href="https://kolisagar-212-970-4133.github.io/spanscope/"><img width="49%" src="./assets/spanscope.svg" alt="SpanScope · Explore a 480 ms checkout trace"></a> <a href="https://kolisagar-212-970-4133.github.io/retrylab/"><img width="49%" src="./assets/retrylab.svg" alt="RetryLab · Compare retry policies during an outage"></a>
 
 **[SpanScope](https://kolisagar-212-970-4133.github.io/spanscope/)**　A 480 ms checkout hides a 196 ms database call. Filter the demo by `sql` or inspect your own Zipkin trace locally. Overlapping child spans count only once. [Source ↗](https://github.com/kolisagar-212-970-4133/kolisagar-212-970-4133.github.io/tree/main/spanscope)
