@@ -2,7 +2,9 @@
 
 <p align="center"><a href="https://kolisagar-212-970-4133.github.io/"><strong>Launch Systems Lab ↗</strong></a>　 ·　 <a href="https://kolisagar-212-970-4133.github.io/#stats">Live GitHub stats</a>　 ·　 <a href="https://www.linkedin.com/in/sagar-koli-87a62a157/">LinkedIn</a>　 ·　 Pune, India</p>
 
-I build tools to answer questions that averages hide. Which call slowed checkout? Did retries save requests? What changed when we shipped a new ranking model?
+I’m Sagar Koli, a Java backend developer in Pune. At **Systems Lab**, I build tools to find slow database calls, compare CPU profiles and replay API failures.
+
+**[TheAlgorithms/Java · PR #7821](https://github.com/TheAlgorithms/Java/pull/7821)**　An integer overflow made a search probe index `-1`. I proposed widening the key before subtraction and verified the fix against 100,000 randomized searches. [See the three-element example](https://github.com/TheAlgorithms/Java/issues/7820).
 
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkolisagar-212-970-4133&query=%24.public_repos&label=Public%20repos&style=for-the-badge&labelColor=081c2b&color=63e7fa)](https://kolisagar-212-970-4133.github.io/) [![GitHub followers](https://img.shields.io/github/followers/kolisagar-212-970-4133?label=Followers&style=for-the-badge&labelColor=081c2b&color=63e7fa)](https://kolisagar-212-970-4133.github.io/) [![GitHub stars](https://img.shields.io/github/stars/kolisagar-212-970-4133?label=Stars&style=for-the-badge&labelColor=081c2b&color=63e7fa)](https://kolisagar-212-970-4133.github.io/)
 
@@ -30,7 +32,7 @@ I build tools to answer questions that averages hide. Which call slowed checkout
 
 ![Open source — ML.js regression tests](./assets/strip1.svg)
 
-Five AI-assisted pull requests with regression tests. Each link leads to the code, test cases and current review status.
+Five AI-assisted ML.js proposals with regression tests. These pull requests closed without merging. The links preserve the code and review history.
 
 | Pull request | What the proposed fix addresses |
 | --- | --- |
