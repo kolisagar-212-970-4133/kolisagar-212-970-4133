@@ -6,6 +6,8 @@ I build tools to answer questions that averages hide. Which call slowed checkout
 
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkolisagar-212-970-4133&query=%24.public_repos&label=Public%20repos&style=for-the-badge&labelColor=081c2b&color=63e7fa)](https://kolisagar-212-970-4133.github.io/) [![GitHub followers](https://img.shields.io/github/followers/kolisagar-212-970-4133?label=Followers&style=for-the-badge&labelColor=081c2b&color=63e7fa)](https://kolisagar-212-970-4133.github.io/) [![GitHub stars](https://img.shields.io/github/stars/kolisagar-212-970-4133?label=Stars&style=for-the-badge&labelColor=081c2b&color=63e7fa)](https://kolisagar-212-970-4133.github.io/)
 
+**[Chrome extensions ↗](https://github.com/kolisagar-212-970-4133/systems-lab-chrome)**　RoleSignal checks job listings · GridDelta compares tables · VeilShot masks screenshots.
+
 [![Systems Lab — Open console](./assets/strip0.svg)](https://kolisagar-212-970-4133.github.io/)
 
 <a href="https://kolisagar-212-970-4133.github.io/cachescope/"><img width="49%" src="./assets/cachescope.svg" alt="CacheScope demo"></a> <a href="https://kolisagar-212-970-4133.github.io/budgetwatch/"><img width="49%" src="./assets/budgetwatch.svg" alt="BudgetWatch demo"></a>
